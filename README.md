@@ -428,9 +428,11 @@ Please quote this work if you found it helpful.
   year   = {2026},
   url    = {https://github.com/nataliyakosmyna/opentslm}
 }
+```
 
 Original paper:
 
+```
 @misc{langer2026opentslmtimeserieslanguagemodels,
       title={OpenTSLM: Time-Series Language Models for Reasoning over Multivariate Medical Text- and Time-Series Data}, 
       author={Patrick Langer and Thomas Kaar and Max Rosenblattl and Maxwell A. Xu and Winnie Chow and Martin Maritsch and Robert Jakob and Ning Wang and Juncheng Liu and Aradhana Verma and Brian Han and Daniel Seung Kim and Henry Chubb and Scott Ceresnak and Aydin Zahedivash and Alexander Tarlochan Singh Sandhu and Fatima Rodriguez and Daniel McDuff and Elgar Fleisch and Oliver Aalami and Filipe Barata and Paul Schmiedmayer},
