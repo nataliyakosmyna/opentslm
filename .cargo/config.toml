@@ -1,0 +1,6 @@
+
+# Auto-set by opentslm build.rs: Homebrew Vulkan SDK path.
+# Used by CMake's FindVulkan when --features vulkan is passed on macOS.
+# Add .cargo/config.toml to .gitignore if this path is machine-specific.
+[env]
+VULKAN_SDK = "/opt/homebrew"

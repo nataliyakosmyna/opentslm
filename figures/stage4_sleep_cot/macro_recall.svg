@@ -1,0 +1,100 @@
+<svg width="900" height="500" viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="900" height="500" opacity="1" fill="#FFFFFF" stroke="none"/>
+<text x="450" y="29" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="17.741935483870968" opacity="1" fill="#000000">
+stage4_sleep_cot — Macro Recall
+</text>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="114" y1="431" x2="114" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="166" y1="431" x2="166" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="219" y1="431" x2="219" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="271" y1="431" x2="271" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="324" y1="431" x2="324" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="376" y1="431" x2="376" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="429" y1="431" x2="429" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="481" y1="431" x2="481" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="533" y1="431" x2="533" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="586" y1="431" x2="586" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="638" y1="431" x2="638" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="691" y1="431" x2="691" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="743" y1="431" x2="743" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="796" y1="431" x2="796" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="848" y1="431" x2="848" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="431" x2="875" y2="431"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="419" x2="875" y2="419"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="406" x2="875" y2="406"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="393" x2="875" y2="393"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="380" x2="875" y2="380"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="367" x2="875" y2="367"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="354" x2="875" y2="354"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="342" x2="875" y2="342"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="329" x2="875" y2="329"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="316" x2="875" y2="316"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="303" x2="875" y2="303"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="290" x2="875" y2="290"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="277" x2="875" y2="277"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="265" x2="875" y2="265"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="252" x2="875" y2="252"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="239" x2="875" y2="239"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="226" x2="875" y2="226"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="213" x2="875" y2="213"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="200" x2="875" y2="200"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="188" x2="875" y2="188"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="175" x2="875" y2="175"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="162" x2="875" y2="162"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="149" x2="875" y2="149"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="136" x2="875" y2="136"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="123" x2="875" y2="123"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="110" x2="875" y2="110"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="98" x2="875" y2="98"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="85" x2="875" y2="85"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="72" x2="875" y2="72"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="59" x2="875" y2="59"/>
+<text x="24" y="241" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000" transform="rotate(270, 24, 241)">
+Macro-averaged Recall
+</text>
+<text x="482" y="476" dy="-0.5ex" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+Epoch
+</text>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="219" y1="431" x2="219" y2="51"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="481" y1="431" x2="481" y2="51"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="743" y1="431" x2="743" y2="51"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="88" y1="431" x2="875" y2="431"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="88" y1="303" x2="875" y2="303"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="88" y1="175" x2="875" y2="175"/>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="87,51 87,431 "/>
+<text x="78" y="431" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+0.0
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="82,431 87,431 "/>
+<text x="78" y="303" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+0.2
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="82,303 87,303 "/>
+<text x="78" y="175" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+0.4
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="82,175 87,175 "/>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="88,432 875,432 "/>
+<text x="219" y="442" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+0
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="219,432 219,437 "/>
+<text x="481" y="442" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+1
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="481,432 481,437 "/>
+<text x="743" y="442" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+2
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="743,432 743,437 "/>
+<polygon opacity="0.25" fill="#FFA726" points="219,119 481,115 743,116 743,431 219,431 "/>
+<polyline fill="none" opacity="1" stroke="#F57C00" stroke-width="2" points="219,119 481,115 743,116 "/>
+<circle cx="219" cy="119" r="5" opacity="1" fill="#F57C00" stroke="none" stroke-width="1"/>
+<circle cx="481" cy="115" r="5" opacity="1" fill="#F57C00" stroke="none" stroke-width="1"/>
+<circle cx="743" cy="116" r="5" opacity="1" fill="#F57C00" stroke="none" stroke-width="1"/>
+<rect x="734" y="226" width="137" height="30" opacity="0.9" fill="#FFFFFF" stroke="none"/>
+<rect x="734" y="226" width="137" height="30" opacity="0.4" fill="none" stroke="#000000"/>
+<text x="774" y="236" dy="0.76em" text-anchor="start" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+Val macro recall
+</text>
+<polyline fill="none" opacity="1" stroke="#F57C00" stroke-width="2" points="744,241 766,241 "/>
+</svg>

@@ -1,0 +1,113 @@
+<svg width="900" height="500" viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="900" height="500" opacity="1" fill="#FFFFFF" stroke="none"/>
+<text x="450" y="29" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="17.741935483870968" opacity="1" fill="#000000">
+stage5_ecg_cot — Token Accuracy
+</text>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="114" y1="431" x2="114" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="166" y1="431" x2="166" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="219" y1="431" x2="219" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="271" y1="431" x2="271" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="324" y1="431" x2="324" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="376" y1="431" x2="376" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="429" y1="431" x2="429" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="481" y1="431" x2="481" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="533" y1="431" x2="533" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="586" y1="431" x2="586" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="638" y1="431" x2="638" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="691" y1="431" x2="691" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="743" y1="431" x2="743" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="796" y1="431" x2="796" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="848" y1="431" x2="848" y2="51"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="431" x2="875" y2="431"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="422" x2="875" y2="422"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="412" x2="875" y2="412"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="402" x2="875" y2="402"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="392" x2="875" y2="392"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="382" x2="875" y2="382"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="372" x2="875" y2="372"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="362" x2="875" y2="362"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="353" x2="875" y2="353"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="343" x2="875" y2="343"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="333" x2="875" y2="333"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="323" x2="875" y2="323"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="313" x2="875" y2="313"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="303" x2="875" y2="303"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="293" x2="875" y2="293"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="283" x2="875" y2="283"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="274" x2="875" y2="274"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="264" x2="875" y2="264"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="254" x2="875" y2="254"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="244" x2="875" y2="244"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="234" x2="875" y2="234"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="224" x2="875" y2="224"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="214" x2="875" y2="214"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="204" x2="875" y2="204"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="195" x2="875" y2="195"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="185" x2="875" y2="185"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="175" x2="875" y2="175"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="165" x2="875" y2="165"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="155" x2="875" y2="155"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="145" x2="875" y2="145"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="135" x2="875" y2="135"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="125" x2="875" y2="125"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="116" x2="875" y2="116"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="106" x2="875" y2="106"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="96" x2="875" y2="96"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="86" x2="875" y2="86"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="76" x2="875" y2="76"/>
+<line opacity="1" stroke="#FFFFFF" stroke-width="1" x1="88" y1="66" x2="875" y2="66"/>
+<text x="24" y="241" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000" transform="rotate(270, 24, 241)">
+Token Accuracy
+</text>
+<text x="482" y="476" dy="-0.5ex" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+Epoch
+</text>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="219" y1="431" x2="219" y2="51"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="481" y1="431" x2="481" y2="51"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="743" y1="431" x2="743" y2="51"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="88" y1="431" x2="875" y2="431"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="88" y1="333" x2="875" y2="333"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="88" y1="234" x2="875" y2="234"/>
+<line opacity="0.1" stroke="#000000" stroke-width="1" x1="88" y1="135" x2="875" y2="135"/>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="87,51 87,431 "/>
+<text x="78" y="431" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+0.0
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="82,431 87,431 "/>
+<text x="78" y="333" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+0.2
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="82,333 87,333 "/>
+<text x="78" y="234" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+0.4
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="82,234 87,234 "/>
+<text x="78" y="135" dy="0.5ex" text-anchor="end" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+0.6
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="82,135 87,135 "/>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="88,432 875,432 "/>
+<text x="219" y="442" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+0
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="219,432 219,437 "/>
+<text x="481" y="442" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+1
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="481,432 481,437 "/>
+<text x="743" y="442" dy="0.76em" text-anchor="middle" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+2
+</text>
+<polyline fill="none" opacity="1" stroke="#000000" stroke-width="1" points="743,432 743,437 "/>
+<polygon opacity="0.25" fill="#26A69A" points="219,117 481,121 743,115 743,431 219,431 "/>
+<polyline fill="none" opacity="1" stroke="#00796B" stroke-width="2" points="219,117 481,121 743,115 "/>
+<circle cx="219" cy="117" r="5" opacity="1" fill="#00796B" stroke="none" stroke-width="1"/>
+<circle cx="481" cy="121" r="5" opacity="1" fill="#00796B" stroke="none" stroke-width="1"/>
+<circle cx="743" cy="115" r="5" opacity="1" fill="#00796B" stroke="none" stroke-width="1"/>
+<rect x="723" y="226" width="148" height="30" opacity="0.9" fill="#FFFFFF" stroke="none"/>
+<rect x="723" y="226" width="148" height="30" opacity="0.4" fill="none" stroke="#000000"/>
+<text x="763" y="236" dy="0.76em" text-anchor="start" font-family="sans-serif" font-size="9.67741935483871" opacity="1" fill="#000000">
+Val token accuracy
+</text>
+<polyline fill="none" opacity="1" stroke="#00796B" stroke-width="2" points="733,241 755,241 "/>
+</svg>

@@ -1,0 +1,134 @@
+[package]
+name = "opentslm"
+version = "0.1.0"
+edition = "2021"
+description = "Rust implementation of OpenTSLM using Burn, WGPU, and llama.cpp"
+authors = ["Nataliya Kosmyna <nkosmyna@mit.edu>"]
+homepage = "https://github.com/nataliyakosmyna/opentslm"
+repository = "https://github.com/nataliyakosmyna/opentslm"
+readme = "README.md"
+license = "MIT"
+exclude = ["/figures/*"]
+
+[[bin]]
+name = "opentslm"
+path = "src/main.rs"
+
+[dependencies]
+# Burn ML framework — encoder + projector training (WGPU / Metal backend)
+# default-features = false is critical: burn's default feature set includes
+# "burn-wgpu?/default" which re-enables wgpu's `fusion` feature.
+# burn-wgpu fusion (burn-ir) has a Handle::NotInit bug on Metal that fires
+# during the backward pass when weight tensors are shared across ops.
+# We explicitly opt into autotune (safe) but leave fusion out.
+burn = { version = "0.20", default-features = false, features = [
+    "wgpu",      # WGPU/Metal compute backend
+    "autodiff",  # autograd for training
+    "std",       # required for non-WASM
+    "autotune",  # GPU kernel auto-selection (no relation to fusion)
+] }
+
+# Plotting — SVG only; no bitmap/font-kit dependency.
+# plotters's BitMapBackend uses font-kit to rasterise glyphs, which panics on
+# some macOS installs when CoreText fonts cannot be located at runtime.
+# SVG text elements are plain strings written into the file, so they always
+# work.  An HTML index page tiles the four SVGs for the same at-a-glance view.
+plotters = { version = "0.3", default-features = false, features = [
+    "svg_backend",
+    "line_series",
+    "point_series",
+    "full_palette",
+    "area_series",
+] }
+
+# llama.cpp Rust bindings — frozen LLM backbone via GGUF.
+# The GPU backend is selected automatically per platform (see target sections
+# at the bottom of this file); users can force a specific backend with
+# --features metal | vulkan | cuda.
+# The `openmp` feature is included automatically via llama-cpp-4's `default`
+# feature set; it is safe to leave on and is ignored when OpenMP is absent.
+
+# Serialization
+serde       = { version = "1", features = ["derive"] }
+serde_json  = "1"
+
+# CSV / TSV parsing (M4, PAMAP2/HAR datasets)
+csv = "1"
+
+# Error handling
+anyhow    = "1"
+thiserror = "2"
+
+# CLI argument parsing
+clap = { version = "4", features = ["derive"] }
+
+# Random numbers
+rand = "0.9"
+
+# Parallelism
+rayon = "1"
+
+# Progress bars
+indicatif = "0.18"
+
+# Logging
+tracing            = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Byte-order helpers for EDF reader
+byteorder = "1"
+
+# HuggingFace Hub — model cache lookup and automatic download (always needed)
+hf-hub = { version = "0.5", default-features = false, features = ["ureq"] }
+
+# Dataset downloader — parquet reading (only when `download` feature is enabled)
+parquet = { version = "54", optional = true, default-features = false, features = ["json", "snap"] }
+
+[features]
+# Enable the built-in dataset downloader.
+# Adds parquet reading; hf-hub (already present) handles all HTTP + caching.
+default  = ["download"]
+download = ["parquet"]
+
+# Show every cubecl autotune / cache log line.
+# Without this flag those targets are capped at WARN so the training progress
+# bar is not buried in hundreds of "Tuning MatmulAutotuneKey …" messages.
+verbose = []
+
+
+# ── GPU backend overrides ─────────────────────────────────────────────────────
+#
+# Platform defaults (no flags needed):
+#   macOS          → Metal   (always compiled by llama.cpp on Apple targets,
+#                             regardless of any Cargo feature)
+#   Linux/Windows  → Vulkan  (enabled via the [target] section below)
+#
+# User-selectable overrides:
+#   --features vulkan   Add Vulkan backend on any platform.
+#                       · Linux/Windows: works when Vulkan drivers are installed.
+#                       · macOS: requires MoltenVK via the LunarG Vulkan SDK
+#                         (https://vulkan.lunarg.com/sdk/home#mac).
+#                         Install the SDK and source its setup-env.sh before
+#                         building.  build.rs will print instructions if the
+#                         SDK environment variables are missing.
+#   --features cuda     Add CUDA backend (Linux/Windows only, requires CUDA toolkit).
+#                       Can be combined with vulkan: --features vulkan --features cuda
+#
+# Note: `metal` is NOT exposed as a user feature because llama-cpp-sys-4's build
+# script enables Metal purely based on the Apple target triple, independently of
+# any Cargo feature.  Adding or removing a `metal` feature has no CMake effect.
+vulkan = ["llama-cpp-4/vulkan"]
+cuda   = ["llama-cpp-4/cuda"]
+
+[target.'cfg(target_os = "macos")'.dependencies]
+# macOS: Metal is always compiled by llama.cpp when the target is Apple.
+# The "metal" feature listed here is a marker only (the sys crate's build.rs
+# never reads cfg!(feature="metal"); it gates Metal on target_os="macos").
+# openmp is pulled in via llama-cpp-4's `default` feature.
+llama-cpp-4 = { version = "0.2.6", features = ["metal"] }
+
+[target.'cfg(not(target_os = "macos"))'.dependencies]
+# Linux / Windows: Vulkan for broad GPU support (AMD / NVIDIA / Intel Arc).
+# openmp is pulled in via llama-cpp-4's `default` feature.
+# Add CUDA: cargo build --release --features cuda
+llama-cpp-4 = { version = "0.2.6", features = ["vulkan"] }
